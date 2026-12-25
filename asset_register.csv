@@ -1,0 +1,4 @@
+asset_id,owner,services_observed,event_record_count,severity_values_observed,event_types_observed,decisions_observed,source,data_status
+LAB-01,Not provided in source data,Consultation; Installation,8,high; low; medium,access_denied; configuration_change; login,allow; deny; review,input_practice-data.csv,Fictional practice data
+LAB-02,Not provided in source data,Consultation; Installation; Repair,10,high; low,access_denied; configuration_change; login,allow; deny; review,input_practice-data.csv,Fictional practice data
+LAB-03,Not provided in source data,Installation; Repair,6,high; low; medium,access_denied; configuration_change; login,allow; deny; review,input_practice-data.csv,Fictional practice data

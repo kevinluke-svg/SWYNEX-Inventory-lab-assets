@@ -1,0 +1,24 @@
+SWYNEX Inventory Lab Assets — Validation Log
+Dataset: input_practice-data.csv
+All sample data is fictional and supplied for this practice task.
+
+T01 — Normal input
+Expected: Accept 24 complete records and identify 3 distinct assets.
+Observed: Accepted: 24 records; 3 distinct assets.
+Result: PASS
+Evidence: input has 24 rows; required fields present: event_id, asset, service, severity, event_type, decision; assets: LAB-01, LAB-02, LAB-03.
+
+T02 — Missing or empty input
+Expected: Reject an empty input; do not create an asset register from it.
+Observed: Rejected: input is empty or missing.
+Result: PASS
+Evidence: validator was run against an empty table with the required column headers and returned a rejection.
+
+T03 — Constraint violation
+Expected: Reject a record with severity outside low, medium, high.
+Test input: first source record copied into a temporary test row; severity changed to 'urgent'.
+Observed: Rejected: unsupported severity value(s): urgent.
+Result: PASS
+Evidence: controlled test row rejected by the documented severity constraint.
+
+Note: These are local validation checks on synthetic practice data, not a scan or audit of real systems.

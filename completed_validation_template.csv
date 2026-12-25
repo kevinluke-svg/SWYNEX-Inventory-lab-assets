@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 complete records and identify 3 distinct assets.,Accepted: 24 records; 3 distinct assets.,PASS,evidence/validation_log.txt — T01
+T02,Missing or empty input,Reject an empty input; do not create an asset register from it.,Rejected: input is empty or missing.,PASS,evidence/validation_log.txt — T02
+T03,Constraint violation,"Reject a record with severity outside low, medium, high.",Rejected: unsupported severity value(s): urgent.,PASS,evidence/validation_log.txt — T03
